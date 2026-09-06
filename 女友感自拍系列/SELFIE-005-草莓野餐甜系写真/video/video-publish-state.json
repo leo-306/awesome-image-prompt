@@ -1,0 +1,31 @@
+{
+  "video": "http://127.0.0.1:17321/job-assets/doubao_video_30s_strawberry_picnic_001/outputs/output-01.mp4",
+  "updatedAt": "2026-09-06T13:53:10.136Z",
+  "platforms": {
+    "douyin": {
+      "state": "completed",
+      "detail": "抖音视频已发布（按钮「发布」，确认信号「发布成功」）",
+      "at": "2026-09-06T13:51:05.615Z"
+    },
+    "kuaishou": {
+      "state": "completed",
+      "detail": "快手视频已发布（按钮「发布」，确认信号「发布成功」）",
+      "at": "2026-09-06T13:51:46.448Z"
+    },
+    "channels": {
+      "state": "completed",
+      "detail": "视频号视频已发布（按钮「发表」，确认信号「已跳转到视频号视频内容管理页」）",
+      "at": "2026-09-06T13:52:32.629Z"
+    },
+    "toutiao": {
+      "state": "completed",
+      "detail": "头条视频已发布（按钮「发布」，确认信号「发表成功」）",
+      "at": "2026-09-06T13:52:53.240Z"
+    },
+    "xiaohongshu": {
+      "state": "completed",
+      "detail": "小红书视频已发布（按钮「发布」，确认信号「发布成功」）",
+      "at": "2026-09-06T13:53:10.136Z"
+    }
+  }
+}

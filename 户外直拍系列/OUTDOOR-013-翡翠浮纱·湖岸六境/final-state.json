@@ -1,0 +1,41 @@
+{
+  "projectRoot": "/Users/leo/Documents/awesome-image-prompt",
+  "series": "户外直拍系列",
+  "vol": "OUTDOOR-013",
+  "folderTitle": "翡翠浮纱·湖岸六境",
+  "articleTitle": "翡翠浮纱：森林湖畔六幕白纱写真，仙气全靠树荫漫射光",
+  "articleRelativePath": "户外直拍系列/OUTDOOR-013-翡翠浮纱·湖岸六境/OUTDOOR-013-翡翠浮纱·湖岸六境.md",
+  "state": {
+    "stage": 6,
+    "status": "done",
+    "template": "E",
+    "template_name": "Prompt优化对比",
+    "style": 4,
+    "style_name": "卡片问答流",
+    "article_written": true,
+    "image_text_ready": true,
+    "images_ready": true,
+    "images_total": 8,
+    "images_done": 8,
+    "body_char_count": 1038,
+    "published": true,
+    "article_media_id": "1SqthwjeIpCe8cF9YjMmEBE7QlWWukJtBE8mXDomosWRVPDwydtkfttp1jxDIaR_",
+    "cover_ratio": "2.35:1",
+    "banner_ratio": "16:9",
+    "publish_plan": {
+      "article": "已补齐 image-06/07/08 并发草稿，封面用 image-07.png",
+      "image_text": "用户要求不发贴图"
+    },
+    "completedAt": "2026-09-06T14:10:00.000Z"
+  },
+  "imageMap": {
+    "image-01.png": "石岸拨水",
+    "image-02.png": "浅水平台提裙",
+    "image-03.png": "窄石径行走停顿",
+    "image-04.png": "岩石侧坐",
+    "image-05.png": "低垂树枝抬手",
+    "image-06.png": "浅湾背身回眸",
+    "image-07.png": "封面 2.35:1 宽银幕",
+    "image-08.png": "16:9 错位堆叠合辑引导图"
+  }
+}

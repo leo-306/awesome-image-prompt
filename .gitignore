@@ -16,5 +16,7 @@ social-*.md
 social-publisher.log.*
 docs/
 duck-session.json
+**/video-*.md
+**/video-*.txt
 gen*.log
 .playwright-mcp
