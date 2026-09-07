@@ -1,0 +1,42 @@
+{
+  "projectRoot": "/Users/leo/Documents/awesome-image-prompt",
+  "series": "户外直拍系列",
+  "vol": "OUTDOOR-014",
+  "folderTitle": "溪隐白纱·森涧六境",
+  "articleTitle": "溪隐白纱：森林浅溪里的六幕仙气直拍",
+  "articleRelativePath": "户外直拍系列/OUTDOOR-014-溪隐白纱·森涧六境/OUTDOOR-014-溪隐白纱·森涧六境.md",
+  "state": {
+    "stage": 7,
+    "status": "done",
+    "template": "多案例单提示词（森林浅溪白纱六幕）",
+    "style": "叙事流",
+    "article_written": true,
+    "images_ready": true,
+    "image_text_ready": true,
+    "article_media_id": "1SqthwjeIpCe8cF9YjMmEJlYLmaUggeXmBnLQjjNFjVQFNiSQ_QL6O4S4Q3eEem5",
+    "cover_media_id": "1SqthwjeIpCe8cF9YjMmEJGosPw8gphfKnOT4BUnP2JwUuncWqdRXQBgXNgUpBiZ",
+    "newspic_published": false,
+    "banner_skipped": true,
+    "banner_note": "image-08 引导图未生成：ChatGPT 免费额度触发 24 小时日封顶；用户决定今天发布、不放引导图。正文顶部引导图引用已移除。",
+    "image_jobs": {
+      "image-01.png": "OUTDOOR-014_body01",
+      "image-02.png": "OUTDOOR-014_body02",
+      "image-03.png": "OUTDOOR-014_body03_retry1",
+      "image-04.png": "OUTDOOR-014_body04",
+      "image-05.png": "OUTDOOR-014_body05",
+      "image-06.png": "OUTDOOR-014_body06",
+      "image-07.png": "OUTDOOR-014_cover07_retry1",
+      "image-08.png": null
+    }
+  },
+  "imageMap": {
+    "image-01.png": "浅溪回眸（body 3:4）",
+    "image-02.png": "溪石坐姿（body 3:4）",
+    "image-03.png": "竹椅溪畔（body 2:3）",
+    "image-04.png": "瀑布提裙（body 3:4）",
+    "image-05.png": "溪湾戏水（body 2:3）",
+    "image-06.png": "溪边凝望（body 3:4）",
+    "image-07.png": "封面 2.35:1 宽银幕（cover）",
+    "image-08.png": "16:9 错位堆叠合辑引导图（banner，未生成，已从正文移除）"
+  }
+}
