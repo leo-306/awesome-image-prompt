@@ -1,0 +1,20 @@
+version: 1
+claims:
+  - id: C1
+    text: "半睁眼和枕边平视可以把母版的注意力放在女友尚未清醒的表情与床沿距离上。"
+    type: inference
+    source_ids: []
+    status: bounded
+    boundary: "这是构图设计判断，具体生成结果因模型而异。"
+  - id: C2
+    text: "移动到窗边并采用单肘撑床的中近景，可以清楚区分第二张图的姿势、空间和景别。"
+    type: inference
+    source_ids: []
+    status: bounded
+    boundary: "来自本期提示词设计，须以对应成图复核。"
+  - id: C3
+    text: "说完话后的垂眼浅笑与三分之二侧脸，将第三张图的情绪停在回应之后。"
+    type: inference
+    source_ids: []
+    status: bounded
+    boundary: "画面只有设计意图，不冒充真实经历或对话记录。"
