@@ -1,0 +1,31 @@
+{
+  "video": "/Users/leo/Downloads/doubao-video-20260908-181147.mp4",
+  "updatedAt": "2026-09-09T04:16:51.485Z",
+  "platforms": {
+    "douyin": {
+      "state": "completed",
+      "detail": "抖音视频已发布（按钮「发布」，确认信号「发布成功」）",
+      "at": "2026-09-09T03:43:06.028Z"
+    },
+    "kuaishou": {
+      "state": "completed",
+      "detail": "快手视频已发布（按钮「发布」，确认信号「发布成功」）",
+      "at": "2026-09-09T03:43:45.185Z"
+    },
+    "toutiao": {
+      "state": "completed",
+      "detail": "头条视频已发布（按钮「发布」，确认信号「发表成功」）",
+      "at": "2026-09-09T03:44:09.365Z"
+    },
+    "xiaohongshu": {
+      "state": "completed",
+      "detail": "小红书视频已发布（按钮「发布」，确认信号「发布成功」）",
+      "at": "2026-09-09T03:44:28.253Z"
+    },
+    "channels": {
+      "state": "completed",
+      "detail": "视频号视频已发布（按钮「发表」，确认信号「已跳转到视频号视频内容管理页」）",
+      "at": "2026-09-09T04:16:51.483Z"
+    }
+  }
+}

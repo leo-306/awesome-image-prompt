@@ -1,0 +1,31 @@
+{
+  "video": "/Users/leo/Documents/awesome-image-prompt/户外直拍系列/OUTDOOR-008-霜白六境·柔光通透写真/video-01.mp4",
+  "updatedAt": "2026-09-10T03:20:27.543Z",
+  "platforms": {
+    "douyin": {
+      "state": "completed",
+      "detail": "抖音视频已发布（按钮「发布」，确认信号「发布成功」）",
+      "at": "2026-09-10T02:39:22.068Z"
+    },
+    "channels": {
+      "state": "completed",
+      "detail": "视频号视频已发布（按钮「发表」，确认信号「已跳转到视频号视频内容管理页」）",
+      "at": "2026-09-10T02:40:35.123Z"
+    },
+    "toutiao": {
+      "state": "completed",
+      "detail": "头条视频已发布（按钮「发布」，确认信号「发表成功」）",
+      "at": "2026-09-10T02:40:55.186Z"
+    },
+    "xiaohongshu": {
+      "state": "completed",
+      "detail": "小红书视频已发布（按钮「发布」，确认信号「发布成功」）",
+      "at": "2026-09-10T02:41:26.446Z"
+    },
+    "kuaishou": {
+      "state": "completed",
+      "detail": "快手视频已发布（按钮「发布」，确认信号「发布成功」）",
+      "at": "2026-09-10T03:20:27.537Z"
+    }
+  }
+}

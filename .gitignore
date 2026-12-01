@@ -20,3 +20,7 @@ duck-session.json
 **/video-*.txt
 gen*.log
 .playwright-mcp
+.workbuddy
+output
+auto-chat推广系列
+提示词反推
