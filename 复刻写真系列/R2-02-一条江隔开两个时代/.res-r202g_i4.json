@@ -1,0 +1,30 @@
+{
+  "id": "r202g_i4",
+  "platform": "doubao",
+  "mode": "image",
+  "status": "done",
+  "prompt": "JOB_ID: r202g_i4\n请立即生成图片。不要解释、不要分析、不要复述提示词，直接调用图像生成工具并输出图片。\n竖版复古邮票版式平面插画，完整外圈锯齿齿孔，内侧卷草雕花双线装饰边框，做旧泛黄米色纸张基底，胶印网点颗粒与轻微套色偏移，墨色深浅斑驳，平面正面对称分栏排版，深靛蓝粗重大衬线标题叠压在上部楼群之后，中部为对岸摩天楼群插画，双球电视塔、扭转超高层与梯形开口塔楼并立，楼体窗格密布、部分亮灯，前景江面倒影与一艘亮灯游船，左侧低矮老码头仓库屋顶，背景深蓝夜空与薄云，背景淡粉晕染天空与留白云团，左下角圆形压印邮戳与波浪销票线，左侧地名小字区与朱红方印，右侧面值与航空邮务小字区，底部通栏信息条，低饱和暖旧调，藏青蓝与米色为主，砖红陶土点缀，灰蓝江面，淡粉天空，雕版胶印邮票质感，全画面清晰，无镜头畸变无光晕，怀旧都市旅行纪念风格，齿孔完整，不照搬原图具体文字，无品牌无水印。画面上只出现中文，文字为虚构中文地名（如江城、河城），不出现任何英文字母，不出现真实城市名、真实年份与真实邮编。",
+  "expectedImageCount": 1,
+  "sourceImages": [],
+  "metadata": {
+    "doubaoModel": "Seedream 5.5",
+    "closeTab": true
+  },
+  "conversationUrl": "https://www.doubao.com/chat/38457693237826562",
+  "tabId": 1224705927,
+  "attempt": 0,
+  "refreshCount": 0,
+  "errorMessage": null,
+  "workerId": "ext_f7ed0eb0-3a82-4d1c-a4fc-670e58cc56ee",
+  "outputFiles": [
+    "/Users/leo/Library/Application Support/auto-chat/jobs/r202g_i4/outputs/output-01.png"
+  ],
+  "textOutputFile": null,
+  "screenshotFiles": [],
+  "persistTab": false,
+  "parentJobId": null,
+  "outputDir": null,
+  "copiedOutputFiles": [],
+  "createdAt": "2026-12-01T09:20:22.099Z",
+  "updatedAt": "2026-12-01T09:21:33.281Z"
+}
